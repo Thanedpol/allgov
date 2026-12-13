@@ -1,0 +1,2754 @@
+[
+ {
+  "name": "Thai Consular",
+  "owner": "กรมการกงสุล กระทรวงการต่างประเทศ",
+  "desc": "ดูข้อมูลทำพาสปอร์ต วีซ่า นิติกรณ์ และหาสถานทูตไทยทั่วโลกก่อนเดินทาง",
+  "need": "gov",
+  "ios": "https://apps.apple.com/th/app/id1043566090",
+  "play": "",
+  "web": "https://www.consular.go.th",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1043566090",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "กงสุล พาสปอร์ต หนังสือเดินทาง สถานทูต คนไทยในต่างประเทศ",
+  "_from": "civic"
+ },
+ {
+  "name": "QPassport",
+  "owner": "กรมการกงสุล กระทรวงการต่างประเทศ",
+  "desc": "จองคิวทำหนังสือเดินทางล่วงหน้าที่กรมการกงสุลและสำนักงานหนังสือเดินทาง",
+  "need": "gov",
+  "ios": "",
+  "play": "",
+  "web": "https://www.qpassport.in.th",
+  "evidence": [
+   {
+    "url": "https://image.mfa.go.th/mfa/0/mkKfL2iULZ/migrate_directory/news3-20200709-153246-302670.pdf",
+    "label": "ประกาศกรมการกงสุล"
+   }
+  ],
+  "status": "A",
+  "syn": "พาสปอร์ต หนังสือเดินทาง จองคิว ทำพาสปอร์ต นัดหมาย",
+  "_from": "civic"
+ },
+ {
+  "name": "DOPA Citizen Service",
+  "owner": "กรมการปกครอง กระทรวงมหาดไทย",
+  "desc": "แอปกลางของกรมการปกครองสำหรับใช้บริการภาครัฐแบบออนไลน์",
+  "need": "gov",
+  "ios": "https://apps.apple.com/th/app/id1613535007",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1613535007",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "กรมการปกครอง อำเภอ ทะเบียนราษฎร บริการออนไลน์ dopa",
+  "_from": "civic"
+ },
+ {
+  "name": "ศูนย์ดำรงธรรม 1567",
+  "owner": "สำนักงานปลัดกระทรวงมหาดไทย (ศูนย์ดำรงธรรม)",
+  "desc": "ร้องเรียนร้องทุกข์ต่อศูนย์ดำรงธรรมออนไลน์ แล้วติดตามเรื่องได้",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/id1662267837",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1662267837",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ร้องเรียน ร้องทุกข์ ดำรงธรรม 1567 มหาดไทย แจ้งปัญหา",
+  "_from": "civic"
+ },
+ {
+  "name": "Thailand VRT",
+  "owner": "กรมสรรพากร",
+  "desc": "นักท่องเที่ยวต่างชาติขอคืนภาษีมูลค่าเพิ่มได้เร็วขึ้นโดยไม่ต้องต่อคิวที่สนามบิน",
+  "need": "tax",
+  "ios": "https://apps.apple.com/th/app/id1485512876",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1485512876",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "คืนภาษี vat refund นักท่องเที่ยว สรรพากร สนามบิน",
+  "_from": "civic"
+ },
+ {
+  "name": "e-Tracking Thai Customs",
+  "owner": "กรมศุลกากร",
+  "desc": "ติดตามสถานะใบขนสินค้าขาเข้าขาออกและพิธีการศุลกากรผ่านมือถือ",
+  "need": "tax",
+  "ios": "https://apps.apple.com/th/app/id1207189217",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1207189217",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ศุลกากร ใบขนสินค้า นำเข้า ส่งออก ติดตามสถานะ",
+  "_from": "civic"
+ },
+ {
+  "name": "HS Check",
+  "owner": "กรมศุลกากร",
+  "desc": "ค้นหาพิกัดอัตราภาษีศุลกากรของสินค้าที่นำเข้ามาในไทย",
+  "need": "tax",
+  "ios": "https://apps.apple.com/th/app/id1190764347",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1190764347",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "พิกัดศุลกากร hs code ภาษีนำเข้า อากร ศุลกากร",
+  "_from": "civic"
+ },
+ {
+  "name": "TRD Property Valuation",
+  "owner": "กรมธนารักษ์",
+  "desc": "ค้นราคาประเมินที่ดิน ห้องชุด และสิ่งปลูกสร้างของกรมธนารักษ์",
+  "need": "home",
+  "ios": "https://apps.apple.com/th/app/id1488063387",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1488063387",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ราคาประเมิน ที่ดิน ห้องชุด คอนโด ธนารักษ์ ภาษีที่ดิน",
+  "_from": "civic"
+ },
+ {
+  "name": "TRD e-Commerce",
+  "owner": "กรมธนารักษ์",
+  "desc": "ซื้อเหรียญที่ระลึกและผลิตภัณฑ์เหรียญจากกรมธนารักษ์ทางออนไลน์",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/id6499300418",
+  "play": "https://play.google.com/store/apps/details?id=th.go.treasury.ecommerce",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6499300418",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.treasury.ecommerce",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "เหรียญที่ระลึก เหรียญ กษาปณ์ ธนารักษ์ ซื้อเหรียญ",
+  "_from": "civic"
+ },
+ {
+  "name": "TRD Smart Pay",
+  "owner": "กรมธนารักษ์",
+  "desc": "ผู้เช่าที่ราชพัสดุดูสัญญาและชำระค่าเช่าค่าธรรมเนียมออนไลน์",
+  "need": "home",
+  "ios": "https://apps.apple.com/th/app/id1551793197",
+  "play": "https://play.google.com/store/apps/details?id=th.go.treasury.trdsmartpays",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1551793197",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.treasury.trdsmartpays",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ที่ราชพัสดุ ค่าเช่า ธนารักษ์ จ่ายค่าเช่า",
+  "_from": "civic"
+ },
+ {
+  "name": "Excise D-License",
+  "owner": "กรมสรรพสามิต",
+  "desc": "ยื่นและจัดการใบอนุญาตขายสุรา ยาสูบ และไพ่ทางออนไลน์",
+  "need": "tax",
+  "ios": "https://apps.apple.com/th/app/id6478752085",
+  "play": "https://play.google.com/store/apps/details?id=th.go.excise.elc.elicense",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6478752085",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.excise.elc.elicense",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ใบอนุญาตขายสุรา ใบอนุญาตยาสูบ ไพ่ สรรพสามิต ขายเหล้า บุหรี่",
+  "_from": "civic"
+ },
+ {
+  "name": "Excise Plus",
+  "owner": "กรมสรรพสามิต",
+  "desc": "ผู้เสียภาษีดูข้อมูลธุรกรรมกับกรมสรรพสามิตทุกช่องทางในที่เดียว",
+  "need": "tax",
+  "ios": "https://apps.apple.com/th/app/id1644843588",
+  "play": "https://play.google.com/store/apps/details?id=th.go.excise.tpa.excise.plus",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1644843588",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.excise.tpa.excise.plus",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สรรพสามิต ภาษีสรรพสามิต ผู้เสียภาษี ธุรกรรม",
+  "_from": "civic"
+ },
+ {
+  "name": "BMA Tax Map",
+  "owner": "สำนักการคลัง กรุงเทพมหานคร",
+  "desc": "ตรวจข้อมูลภาษีที่ดินและสิ่งปลูกสร้าง ภาษีป้าย และยื่นคัดค้านการประเมินใน กทม.",
+  "need": "tax",
+  "ios": "https://apps.apple.com/th/app/id1644677970",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1644677970",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ภาษีที่ดิน ภาษีป้าย กทม กรุงเทพ ภาษีบ้าน คัดค้านภาษี",
+  "_from": "civic"
+ },
+ {
+  "name": "Police Care",
+  "owner": "สำนักงานตำรวจแห่งชาติ",
+  "desc": "หาสถานีตำรวจใกล้ตัว ดูเบอร์ติดต่อ และอ่านคู่มือติดต่อตำรวจ",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id6754902103",
+  "play": "https://play.google.com/store/apps/details?id=th.go.police.policecare",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6754902103",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.police.policecare",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ตำรวจ โรงพัก สถานีตำรวจ ใกล้ฉัน แจ้งความ",
+  "_from": "civic"
+ },
+ {
+  "name": "CRIMES PUBLIC SERVICE",
+  "owner": "สำนักงานตำรวจแห่งชาติ",
+  "desc": "ผู้เสียหายติดตามความคืบหน้าคดีที่แจ้งความไว้กับสถานีตำรวจ",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id6477123975",
+  "play": "https://play.google.com/store/apps/details?id=com.crimespublicservice.cps",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6477123975",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.crimespublicservice.cps",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ติดตามคดี แจ้งความ ความคืบหน้าคดี ตำรวจ crimes",
+  "_from": "civic"
+ },
+ {
+  "name": "ขับดี",
+  "owner": "สำนักงานตำรวจแห่งชาติ",
+  "desc": "เช็กคะแนนความประพฤติการขับขี่ ใบสั่ง และโต้แย้งข้อกล่าวหาผ่านมือถือ",
+  "need": "car",
+  "ios": "https://apps.apple.com/th/app/id1501805193",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1501805193",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ใบสั่ง ตัดแต้ม คะแนนขับขี่ ใบสั่งจราจร ตำรวจจราจร",
+  "_from": "civic"
+ },
+ {
+  "name": "Cyber Check",
+  "owner": "กองบัญชาการตำรวจสืบสวนสอบสวนอาชญากรรมทางเทคโนโลยี (สอท.)",
+  "desc": "ตรวจเบอร์โทรและบัญชีธนาคารต้องสงสัยก่อนโอนเงิน กันมิจฉาชีพ",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id6670455589",
+  "play": "https://play.google.com/store/apps/details?id=th.go.ccib.cybercheck",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6670455589",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.ccib.cybercheck",
+    "label": "Google Play"
+   },
+   {
+    "url": "https://www.prd.go.th/th/content/category/detail/id/39/iid/459601",
+    "label": "กรมประชาสัมพันธ์"
+   }
+  ],
+  "status": "A",
+  "syn": "เช็กเบอร์ เช็กบัญชี มิจฉาชีพ แก๊งคอลเซ็นเตอร์ ภัยออนไลน์ ตำรวจไซเบอร์",
+  "_from": "civic"
+ },
+ {
+  "name": "Thai Police Online",
+  "owner": "สำนักงานตำรวจแห่งชาติ",
+  "desc": "แจ้งความคดีออนไลน์ เช่น ถูกหลอกโอนเงิน ได้ตลอด 24 ชั่วโมง",
+  "need": "police",
+  "ios": "",
+  "play": "",
+  "web": "https://www.thaipoliceonline.go.th",
+  "evidence": [
+   {
+    "url": "https://www.thaipoliceonline.go.th",
+    "label": "สำนักงานตำรวจแห่งชาติ"
+   }
+  ],
+  "status": "A",
+  "syn": "แจ้งความออนไลน์ ถูกโกง ถูกหลอก มิจฉาชีพ 1441 ภัยออนไลน์",
+  "_from": "civic"
+ },
+ {
+  "name": "COJ Connect",
+  "owner": "สำนักงานศาลยุติธรรม",
+  "desc": "ยืนยันตัวตนเพื่อใช้บริการออนไลน์ของศาลยุติธรรมและติดตามข่าวประกาศศาล",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id1639835818",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1639835818",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ศาล ศาลยุติธรรม ยืนยันตัวตน คดี coj",
+  "_from": "civic"
+ },
+ {
+  "name": "e-Litigation",
+  "owner": "สำนักงานศาลปกครอง",
+  "desc": "คู่กรณีรับแจ้งเตือนหมาย คำสั่งศาล และความเคลื่อนไหวคดีปกครอง",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id1607460645",
+  "play": "https://play.google.com/store/apps/details?id=th.co.admincourt.elitigation.prod",
+  "web": "https://elitigation.admincourt.go.th",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1607460645",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.co.admincourt.elitigation.prod",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ศาลปกครอง ฟ้องคดีปกครอง คดี หมายศาล ยื่นฟ้องออนไลน์",
+  "_from": "civic"
+ },
+ {
+  "name": "Admincourt",
+  "owner": "สำนักงานศาลปกครอง",
+  "desc": "ดูบัญชีนัดของศาลปกครองและสืบค้นคำพิพากษาคำสั่งศาลปกครองสูงสุด",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id1147901808",
+  "play": "https://play.google.com/store/apps/details?id=com.encas.admincourt",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1147901808",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.encas.admincourt",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ศาลปกครอง คำพิพากษา นัดคดี บัญชีนัด",
+  "_from": "civic"
+ },
+ {
+  "name": "LED e-Service",
+  "owner": "กรมบังคับคดี",
+  "desc": "ค้นทรัพย์ขายทอดตลาด ดูถ่ายทอดสด จองคิวเข้าประมูล และเช็กคดีล้มละลาย",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id6670161364",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6670161364",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ขายทอดตลาด ทรัพย์บังคับคดี บ้านมือสอง ประมูล ล้มละลาย กรมบังคับคดี",
+  "_from": "civic"
+ },
+ {
+  "name": "LED OFFERING",
+  "owner": "กรมบังคับคดี",
+  "desc": "เสนอราคาและซื้อทรัพย์ขายทอดตลาดของกรมบังคับคดีทางอิเล็กทรอนิกส์",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id6502375800",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6502375800",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ประมูลออนไลน์ e-auction ขายทอดตลาด กรมบังคับคดี",
+  "_from": "civic"
+ },
+ {
+  "name": "DSI กรมสอบสวนคดีพิเศษ",
+  "owner": "กรมสอบสวนคดีพิเศษ",
+  "desc": "ร้องเรียน แจ้งเบาะแส และตรวจสถานะคดีพิเศษหรือเรื่องร้องเรียนกับ DSI",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id1145225101",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1145225101",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ดีเอสไอ dsi คดีพิเศษ แจ้งเบาะแส ร้องเรียน 1202",
+  "_from": "civic"
+ },
+ {
+  "name": "OAG-Tracking",
+  "owner": "สำนักงานอัยการสูงสุด",
+  "desc": "ติดตามสถานะคดีและวันนัดในชั้นอัยการผ่านมือถือ",
+  "need": "police",
+  "ios": "https://apps.apple.com/th/app/id1433266498",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1433266498",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "อัยการ ติดตามคดี นัดคดี สำนักงานอัยการสูงสุด",
+  "_from": "civic"
+ },
+ {
+  "name": "NACC MOBILE",
+  "owner": "สำนักงาน ป.ป.ช.",
+  "desc": "แจ้งเบาะแสทุจริต ติดตามผล และค้นเรื่องที่ ป.ป.ช. ชี้มูลความผิด",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/id6469099517",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6469099517",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ปปช ทุจริต คอร์รัปชัน แจ้งเบาะแส โกง",
+  "_from": "civic"
+ },
+ {
+  "name": "ผู้ตรวจการแผ่นดิน",
+  "owner": "สำนักงานผู้ตรวจการแผ่นดิน",
+  "desc": "ร้องเรียนเมื่อเดือดร้อนหรือไม่ได้รับความเป็นธรรมจากหน่วยงานรัฐ",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/id1084977713",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1084977713",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ผู้ตรวจการแผ่นดิน ร้องเรียน หน่วยงานรัฐ ไม่เป็นธรรม ombudsman",
+  "_from": "civic"
+ },
+ {
+  "name": "รับเรื่องและให้คำปรึกษากฎหมาย",
+  "owner": "สำนักงานกองทุนยุติธรรม กระทรวงยุติธรรม",
+  "desc": "ยื่นขอความช่วยเหลือจากกองทุนยุติธรรม ติดตามสถานะ และนัดปรึกษากฎหมาย",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/id6838628279",
+  "play": "https://play.google.com/store/apps/details?id=th.go.moj.jfscl",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6838628279",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.moj.jfscl",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "กองทุนยุติธรรม ปรึกษากฎหมาย ทนาย ประกันตัว ช่วยเหลือคดี",
+  "_from": "civic"
+ },
+ {
+  "name": "SMART TOEA",
+  "owner": "กรมการจัดหางาน",
+  "desc": "ตรวจตำแหน่งงานและบริษัทจัดหางาน แจ้งการเดินทางไปทำงานต่างประเทศ",
+  "need": "work",
+  "ios": "https://apps.apple.com/th/app/id1546482162",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1546482162",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ทำงานต่างประเทศ จัดหางาน แรงงานไทยในต่างประเทศ แจ้งเดินทาง",
+  "_from": "civic"
+ },
+ {
+  "name": "DOE Protect",
+  "owner": "กรมการจัดหางาน",
+  "desc": "แรงงานไทยไปต่างประเทศร้องเรียน แจ้งเบาะแส และติดตามเรื่องได้",
+  "need": "work",
+  "ios": "https://apps.apple.com/th/app/id6794173951",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6794173951",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ร้องเรียน ถูกหลอกไปทำงาน นายหน้า ต่างประเทศ จัดหางาน",
+  "_from": "civic"
+ },
+ {
+  "name": "Khonthamngan คนทำงานอิสระ",
+  "owner": "กรมการจัดหางาน",
+  "desc": "หางานฟรีแลนซ์หรือประกาศจ้างงานอิสระทั้งงานหลักและงานเสริม",
+  "need": "work",
+  "ios": "https://apps.apple.com/th/app/id6472918955",
+  "play": "https://play.google.com/store/apps/details?id=th.go.doe.ktn",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6472918955",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.doe.ktn",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ฟรีแลนซ์ งานอิสระ งานเสริม หางาน จ้างงาน",
+  "_from": "civic"
+ },
+ {
+  "name": "สิทธิคนพิการ ตามมาตรา 35",
+  "owner": "กรมการจัดหางาน",
+  "desc": "คนพิการหรือผู้ดูแลยื่นขอรับสิทธิตามมาตรา 35 ผ่านมือถือได้เอง",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/id6760998360",
+  "play": "https://play.google.com/store/apps/details?id=th.go.doe.m35",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6760998360",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.doe.m35",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "คนพิการ มาตรา 35 สิทธิคนพิการ จ้างงานคนพิการ ผู้ดูแล",
+  "_from": "civic"
+ },
+ {
+  "name": "DSD",
+  "owner": "กรมพัฒนาฝีมือแรงงาน",
+  "desc": "ดูหลักสูตรและสมัครฝึกอบรมหรือทดสอบมาตรฐานฝีมือแรงงาน",
+  "need": "work",
+  "ios": "https://apps.apple.com/th/app/id1529223067",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1529223067",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ฝึกอาชีพ อบรมฟรี ทดสอบฝีมือแรงงาน พัฒนาฝีมือแรงงาน",
+  "_from": "civic"
+ },
+ {
+  "name": "INDE-REGIS",
+  "owner": "กระทรวงแรงงาน",
+  "desc": "ขึ้นทะเบียนแรงงานอิสระ ค้นหางาน และรับสิทธิประโยชน์สำหรับสมาชิก",
+  "need": "work",
+  "ios": "https://apps.apple.com/th/app/id6618127067",
+  "play": "https://play.google.com/store/apps/details?id=com.mol.inde.regis",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6618127067",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.mol.inde.regis",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "แรงงานอิสระ ขึ้นทะเบียน แรงงานนอกระบบ หางาน",
+  "_from": "civic"
+ },
+ {
+  "name": "เงินเด็ก",
+  "owner": "กรมกิจการเด็กและเยาวชน",
+  "desc": "ลงทะเบียนและตรวจสิทธิเงินอุดหนุนเลี้ยงดูเด็กแรกเกิดถึง 6 ปี",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/id1600209029",
+  "play": "https://play.google.com/store/apps/details?id=com.dcy.app",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1600209029",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.dcy.app",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "เงินอุดหนุนเด็กแรกเกิด เงินเด็ก 600 บาท ลงทะเบียน ตรวจสิทธิ",
+  "_from": "civic"
+ },
+ {
+  "name": "คุ้มครองเด็ก",
+  "owner": "กรมกิจการเด็กและเยาวชน",
+  "desc": "แจ้งเหตุเมื่อพบเด็กถูกทำร้าย ทอดทิ้ง หรืออยู่ในภาวะเสี่ยง",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/id1559214500",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1559214500",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "แจ้งเหตุเด็ก ทารุณเด็ก เด็กถูกทอดทิ้ง ความรุนแรง คุ้มครองเด็ก",
+  "_from": "civic"
+ },
+ {
+  "name": "บัตรคนพิการ",
+  "owner": "กรมส่งเสริมและพัฒนาคุณภาพชีวิตคนพิการ",
+  "desc": "แสดงบัตรประจำตัวคนพิการแบบดิจิทัลและ QR Code เพื่อรับสิทธิ",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/id1561584845",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1561584845",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "บัตรคนพิการ คนพิการ บัตรดิจิทัล สิทธิคนพิการ",
+  "_from": "civic"
+ },
+ {
+  "name": "DepFund กู้ยืมเงินคนพิการ",
+  "owner": "กรมส่งเสริมและพัฒนาคุณภาพชีวิตคนพิการ",
+  "desc": "คนพิการและผู้ดูแลยื่นกู้เงินกองทุนประกอบอาชีพ ติดตามสถานะ และชำระหนี้",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/id6472027229",
+  "play": "https://play.google.com/store/apps/details?id=com.dep.fund",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6472027229",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.dep.fund",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "กู้เงินคนพิการ กองทุนคนพิการ ไม่มีดอกเบี้ย ประกอบอาชีพ",
+  "_from": "civic"
+ },
+ {
+  "name": "GOLD by DOP",
+  "owner": "กรมกิจการผู้สูงอายุ",
+  "desc": "ดูสิทธิสวัสดิการ ข่าวสาร และขอความช่วยเหลือฉุกเฉินสำหรับผู้สูงอายุ",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/id1374928701",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1374928701",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ผู้สูงอายุ คนแก่ สวัสดิการผู้สูงอายุ ผู้ดูแล",
+  "_from": "civic"
+ },
+ {
+  "name": "บัตรสวัสดิการแห่งรัฐ",
+  "owner": "กระทรวงการคลัง",
+  "desc": "ลงทะเบียน ตรวจผล และยื่นอุทธรณ์สิทธิบัตรสวัสดิการแห่งรัฐ",
+  "need": "welfare",
+  "ios": "",
+  "play": "",
+  "web": "https://welfare.mof.go.th",
+  "evidence": [
+   {
+    "url": "https://welfare.mof.go.th/",
+    "label": "กระทรวงการคลัง"
+   }
+  ],
+  "status": "A",
+  "syn": "บัตรคนจน บัตรสวัสดิการแห่งรัฐ ลงทะเบียน ตรวจสิทธิ อุทธรณ์",
+  "_from": "civic"
+ },
+ {
+  "name": "OCPB Connect",
+  "owner": "สำนักงานคณะกรรมการคุ้มครองผู้บริโภค",
+  "desc": "ตรวจข้อมูลผู้ประกอบการ ดูเตือนภัยสินค้าและบริการ ก่อนซื้อ",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/id1519369999",
+  "play": "https://play.google.com/store/apps/details?id=com.ocpb.connect",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1519369999",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.ocpb.connect",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สคบ คุ้มครองผู้บริโภค เช็กร้านค้า เตือนภัยสินค้า",
+  "_from": "civic"
+ },
+ {
+  "name": "CIVIC",
+  "owner": "สำนักงานคณะกรรมการการเลือกตั้ง",
+  "desc": "สื่อความรู้เรื่องประชาธิปไตยและการเลือกตั้งจาก กกต.",
+  "need": "data",
+  "ios": "https://apps.apple.com/th/app/id1545105364",
+  "play": "https://play.google.com/store/apps/details?id=ect.go.th.civic",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1545105364",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=ect.go.th.civic",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "กกต เลือกตั้ง ประชาธิปไตย พลเมือง",
+  "_from": "civic"
+ },
+ {
+  "name": "Korat City",
+  "owner": "เทศบาลนครนครราชสีมา",
+  "desc": "ชาวโคราชร้องเรียนแจ้งเหตุ อ่านข่าวสาร และดูเบอร์สำคัญของเทศบาล",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/id1485508281",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1485508281",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "โคราช นครราชสีมา เทศบาล ร้องเรียน 1132",
+  "_from": "civic"
+ },
+ {
+  "name": "เทศบาลนครสุราษฎร์ธานี",
+  "owner": "เทศบาลนครสุราษฎร์ธานี",
+  "desc": "ติดตามข่าวเทศบาลและร้องทุกข์ปัญหาในเขตเทศบาลนครสุราษฎร์ธานี",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/id1623782448",
+  "play": "https://play.google.com/store/apps/details?id=th.go.suratcity",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1623782448",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.suratcity",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สุราษฎร์ธานี เทศบาล ร้องทุกข์ ร้องเรียน",
+  "_from": "civic"
+ },
+ {
+  "name": "Yala Mobile Application",
+  "owner": "เทศบาลนครยะลา",
+  "desc": "ร้องเรียนปัญหาในพื้นที่และติดตามข่าวกิจกรรมของเทศบาลนครยะลา",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/id1569128438",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1569128438",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ยะลา เทศบาล ร้องเรียน แจ้งปัญหา",
+  "_from": "civic"
+ },
+ {
+  "name": "S.M.A.R.T. SOLDIERS",
+  "owner": "กองทัพบก",
+  "desc": "ติดตามข่าวกองทัพบก และร้องเรียนร้องทุกข์ที่เกี่ยวกับทหารบก",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/id1566106554",
+  "play": "https://play.google.com/store/apps/details?id=th.mi.rta.smartsoldiers",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1566106554",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.mi.rta.smartsoldiers",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ทหาร กองทัพบก ร้องเรียน ทหารเกณฑ์ ร้องทุกข์",
+  "_from": "civic"
+ },
+ {
+  "name": "ฉุกเฉินพลัส (Emergency Plus)",
+  "owner": "สถาบันการแพทย์ฉุกเฉินแห่งชาติ (สพฉ.)",
+  "desc": "แจ้งเหตุเจ็บป่วยฉุกเฉินและใช้บริการการแพทย์ฉุกเฉินของ สพฉ. ได้ในแอปเดียว",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id6761414178",
+  "play": "https://play.google.com/store/apps/details?id=th.go.niems.emergencyplus",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6761414178",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.niems.emergencyplus",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "1669 ฉุกเฉิน เรียกรถพยาบาล สพฉ แจ้งเหตุ อุบัติเหตุ",
+  "_from": "social"
+ },
+ {
+  "name": "Mental Health Check-in (MHCI)",
+  "owner": "กรมสุขภาพจิต",
+  "desc": "ประเมินความเครียด ภาวะซึมเศร้า และความเสี่ยงสุขภาพใจด้วยตัวเอง รู้ผลทันที ฟรี",
+  "need": "health",
+  "ios": "",
+  "play": "",
+  "web": "https://checkin.dmh.go.th/",
+  "evidence": [
+   {
+    "url": "https://checkin.dmh.go.th/",
+    "label": "กรมสุขภาพจิต"
+   }
+  ],
+  "status": "A",
+  "syn": "สุขภาพจิต เครียด ซึมเศร้า ประเมินสุขภาพใจ 1323 กรมสุขภาพจิต",
+  "_from": "social"
+ },
+ {
+  "name": "รักยิ้ม",
+  "owner": "กรมอนามัย",
+  "desc": "ดูแลสุขภาพฟันและช่องปากของตัวเองด้วยความรู้และเครื่องมือจากกรมอนามัย",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id6717581412",
+  "play": "https://play.google.com/store/apps/details?id=com.departmentOfHealth.oneOralHealth",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6717581412",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.departmentOfHealth.oneOralHealth",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ฟัน ช่องปาก ทันตกรรม แปรงฟัน กรมอนามัย",
+  "_from": "social"
+ },
+ {
+  "name": "สมุดสุขภาพผู้สูงอายุ (Bluebook)",
+  "owner": "กรมอนามัย",
+  "desc": "บันทึกและติดตามสุขภาพผู้สูงอายุ ใช้ร่วมกับเจ้าหน้าที่สาธารณสุข อสม. และผู้ดูแล",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id1559857745",
+  "play": "https://play.google.com/store/apps/details?id=com.moph.anamai.bluebook",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1559857745",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.moph.anamai.bluebook",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ผู้สูงอายุ สมุดสุขภาพ สมุดสีฟ้า คนแก่ ผู้ดูแล caregiver",
+  "_from": "social"
+ },
+ {
+  "name": "สมาร์ท อสม พลัส +",
+  "owner": "กรมสนับสนุนบริการสุขภาพ",
+  "desc": "แอปสำหรับ อสม. ใช้เรียนรู้ข้อมูลสุขภาพ และติดตามข่าวสารกับสิทธิประโยชน์ของ อสม.",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id6758941895",
+  "play": "https://play.google.com/store/apps/details?id=com.minerta.smartosm",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6758941895",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.minerta.smartosm",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "อสม อาสาสมัครสาธารณสุข สบส สมาร์ทอสม",
+  "_from": "social"
+ },
+ {
+  "name": "การแพทย์แผนไทยทางไกล",
+  "owner": "กรมการแพทย์แผนไทยและการแพทย์ทางเลือก",
+  "desc": "นัดปรึกษาแพทย์แผนไทยทางไกลและนัดรับยาต่อเนื่องกับหน่วยบริการของกรม",
+  "need": "health",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=th.go.moph.dtam.telemed",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.moph.dtam.telemed",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "แพทย์แผนไทย สมุนไพร ปรึกษาออนไลน์ เทเลเมดิซีน",
+  "_from": "social"
+ },
+ {
+  "name": "DMS Telemedicine",
+  "owner": "กรมการแพทย์",
+  "desc": "นัดปรึกษาแพทย์ทางไกลและนัดรับยาต่อเนื่องกับโรงพยาบาลในสังกัดกรมการแพทย์",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id1518962102",
+  "play": "https://play.google.com/store/apps/details?id=th.go.dms.teleconsult",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1518962102",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.dms.teleconsult",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "หาหมอออนไลน์ เทเลเมดิซีน รับยา กรมการแพทย์",
+  "_from": "social"
+ },
+ {
+  "name": "DMS PHR",
+  "owner": "กรมการแพทย์",
+  "desc": "ดูสิทธิรักษา นัดหมาย คิว ผลตรวจ และประวัติยาของโรงพยาบาลในเครือกรมการแพทย์",
+  "need": "health",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=th.go.dms.openphr",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.dms.openphr",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ประวัติรักษา ผลตรวจ นัดหมอ คิว กรมการแพทย์",
+  "_from": "social"
+ },
+ {
+  "name": "CGD iHealthCare",
+  "owner": "กรมบัญชีกลาง",
+  "desc": "ตรวจสิทธิรักษาพยาบาลข้าราชการของตนเองและครอบครัว และค้นสถานพยาบาลเบิกจ่ายตรง",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id1378081960",
+  "play": "https://play.google.com/store/apps/details?id=th.go.cgd.iHealthCare",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1378081960",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.cgd.iHealthCare",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สิทธิข้าราชการ เบิกจ่ายตรง สวัสดิการรักษาพยาบาล กรมบัญชีกลาง",
+  "_from": "social"
+ },
+ {
+  "name": "บริจาคดวงตา-อวัยวะ",
+  "owner": "สภากาชาดไทย",
+  "desc": "ลงทะเบียนแสดงความจำนงบริจาคดวงตาและอวัยวะออนไลน์ พร้อมรับบัตรผู้บริจาค",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id6461120654",
+  "play": "https://play.google.com/store/apps/details?id=th.or.redcross.eyeorgandonate",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6461120654",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.or.redcross.eyeorgandonate",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "บริจาคอวัยวะ บริจาคดวงตา สภากาชาด ศูนย์ดวงตา",
+  "_from": "social"
+ },
+ {
+  "name": "AED กระตุกหัวใจ",
+  "owner": "สภากาชาดไทย",
+  "desc": "ค้นหาเครื่อง AED และอาสาสมัคร CPR ใกล้ตัว พร้อมดูวิธีใช้ AED และทำ CPR",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id1502524969",
+  "play": "https://play.google.com/store/apps/details?id=com.gov.red.aed",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1502524969",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.gov.red.aed",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "AED CPR หัวใจหยุดเต้น ปฐมพยาบาล กู้ชีพ",
+  "_from": "social"
+ },
+ {
+  "name": "Donation HUB",
+  "owner": "สภากาชาดไทย",
+  "desc": "บริจาคช่วยภารกิจด้านต่างๆ ของสภากาชาดไทยผ่านมือถือ",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id6444783207",
+  "play": "https://play.google.com/store/apps/details?id=com.thairedcrosssociety.donationhub",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6444783207",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.thairedcrosssociety.donationhub",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "บริจาค สภากาชาด ทำบุญ",
+  "_from": "social"
+ },
+ {
+  "name": "อาสาสมัครกาชาด",
+  "owner": "สภากาชาดไทย",
+  "desc": "สมัครเป็นอาสาสมัครและจองกิจกรรมหรือการอบรมของสภากาชาดไทย",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/id1508441053",
+  "play": "https://play.google.com/store/apps/details?id=com.trcshare",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1508441053",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.trcshare",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "อาสาสมัคร จิตอาสา สภากาชาด อบรม",
+  "_from": "social"
+ },
+ {
+  "name": "TUH FOR ALL",
+  "owner": "โรงพยาบาลธรรมศาสตร์เฉลิมพระเกียรติ",
+  "desc": "ตรวจสิทธิรักษา ดูประวัติการรักษา และรับคิวของโรงพยาบาลธรรมศาสตร์ฯ",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id1498326732",
+  "play": "https://play.google.com/store/apps/details?id=com.tuh.plus",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1498326732",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.tuh.plus",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "โรงพยาบาลธรรมศาสตร์ รพ.ธรรมศาสตร์ คิว นัดหมอ",
+  "_from": "social"
+ },
+ {
+  "name": "PMK Smart App",
+  "owner": "โรงพยาบาลพระมงกุฎเกล้า",
+  "desc": "นัดหมาย พบแพทย์ทางไกล ชำระเงิน และรับยาทางไปรษณีย์ของ รพ.พระมงกุฎเกล้า",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id1635957183",
+  "play": "https://play.google.com/store/apps/details?id=com.pmkmedicine.pmkhosapp",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1635957183",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.pmkmedicine.pmkhosapp",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "พระมงกุฎ รพ.พระมงกุฎเกล้า นัดหมอ รับยาไปรษณีย์",
+  "_from": "social"
+ },
+ {
+  "name": "Mor-Or We Care",
+  "owner": "โรงพยาบาลสงขลานครินทร์ มหาวิทยาลัยสงขลานครินทร์",
+  "desc": "ดูนัดหมาย สิทธิรักษา คิว ประวัติแพ้ยา และชำระเงินของ รพ.สงขลานครินทร์",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id1616609059",
+  "play": "https://play.google.com/store/apps/details?id=medpsu.doit.mororpremiumapp",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1616609059",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=medpsu.doit.mororpremiumapp",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สงขลานครินทร์ รพ.ม.อ. หาดใหญ่ นัดหมอ คิว",
+  "_from": "social"
+ },
+ {
+  "name": "BAH Connect",
+  "owner": "โรงพยาบาลภูมิพลอดุลยเดช กรมแพทย์ทหารอากาศ (พัฒนาโดย สพร.)",
+  "desc": "ดูนัดหมายและข้อมูลการรักษาของโรงพยาบาลภูมิพลอดุลยเดชผ่านมือถือ",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id1444823584",
+  "play": "https://play.google.com/store/apps/details?id=th.or.dga.bhr",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1444823584",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.or.dga.bhr",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "โรงพยาบาลภูมิพล รพ.ภูมิพล นัดหมอ ทหารอากาศ",
+  "_from": "social"
+ },
+ {
+  "name": "NRH Care",
+  "owner": "โรงพยาบาลนพรัตนราชธานี กรมการแพทย์",
+  "desc": "ดูนัดหมายและรับการแจ้งเตือนก่อนวันนัดของโรงพยาบาลนพรัตนราชธานี",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id6738396177",
+  "play": "https://play.google.com/store/apps/details?id=giinos.com.nrh_care_mobile_app",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6738396177",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=giinos.com.nrh_care_mobile_app",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "นพรัตน์ รพ.นพรัตนราชธานี นัดหมอ",
+  "_from": "social"
+ },
+ {
+  "name": "SUTH App",
+  "owner": "โรงพยาบาลมหาวิทยาลัยเทคโนโลยีสุรนารี",
+  "desc": "นัด เลื่อนนัด ยกเลิกนัด และรับแจ้งเตือนนัดของโรงพยาบาล มทส.",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/id6670744735",
+  "play": "https://play.google.com/store/apps/details?id=th.go.suth.app",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6670744735",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.suth.app",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "รพ.มทส สุรนารี โคราช นัดหมอ",
+  "_from": "social"
+ },
+ {
+  "name": "CBH PLUS",
+  "owner": "โรงพยาบาลชลบุรี กระทรวงสาธารณสุข",
+  "desc": "ตรวจสิทธิรักษา รับคิวตรวจ และดูประวัติการรักษาของโรงพยาบาลชลบุรี",
+  "need": "health",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=com.cbh.pluss",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.cbh.pluss",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "รพ.ชลบุรี โรงพยาบาลชลบุรี คิว สิทธิรักษา",
+  "_from": "social"
+ },
+ {
+  "name": "ALLRice ที่ปรึกษาชาวนาไทย",
+  "owner": "กรมการข้าว",
+  "desc": "ดูความรู้เรื่องข้าว เตือนภัยในนา คำแนะนำลดต้นทุน และราคาข้าว",
+  "need": "agri",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=th.go.ricethailand.allrice",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.ricethailand.allrice",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ข้าว ชาวนา ปลูกข้าว ราคาข้าว กรมการข้าว",
+  "_from": "social"
+ },
+ {
+  "name": "LDD-SmartFarmer",
+  "owner": "กรมพัฒนาที่ดิน",
+  "desc": "ซื้อขายสินค้าเกษตรกับเกษตรกรโดยตรง ดูราคากลาง และความรู้เรื่องดินและปุ๋ย",
+  "need": "agri",
+  "ios": "https://apps.apple.com/th/app/id6823929563",
+  "play": "https://play.google.com/store/apps/details?id=th.go.ldd.smartfarmer.market",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6823929563",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.ldd.smartfarmer.market",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ตลาดเกษตร ขายผลผลิต ราคากลาง ดิน ปุ๋ย กรมพัฒนาที่ดิน",
+  "_from": "social"
+ },
+ {
+  "name": "Service Provider (เช่าเครื่องจักรกลเกษตร)",
+  "owner": "กรมส่งเสริมการเกษตร",
+  "desc": "หาเช่าเครื่องจักรกลเกษตร เช่น รถไถ รถเกี่ยวข้าว รถปลูกข้าว และโดรน",
+  "need": "agri",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=th.go.doae.serviceprovider",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.doae.serviceprovider",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "เช่ารถไถ รถเกี่ยวข้าว โดรนเกษตร เครื่องจักรกลเกษตร",
+  "_from": "social"
+ },
+ {
+  "name": "Fisheries Next",
+  "owner": "กรมประมง",
+  "desc": "ผู้ประกอบการประมงติดตามตำแหน่งเรือ ตรวจวันทำการ และส่งเอกสารถึงกรมประมง",
+  "need": "agri",
+  "ios": "https://apps.apple.com/th/app/id6737160360",
+  "play": "https://play.google.com/store/apps/details?id=com.fisheries.fisheries_next",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6737160360",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.fisheries.fisheries_next",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "เรือประมง ชาวประมง วันทำการประมง กรมประมง",
+  "_from": "social"
+ },
+ {
+  "name": "Thailand Fish AI",
+  "owner": "กรมประมง",
+  "desc": "ถ่ายรูปปลาให้ AI ทายชนิดพันธุ์ และค้นข้อมูลสัตว์น้ำในห้องสมุดของกรมประมง",
+  "need": "agri",
+  "ios": "https://apps.apple.com/th/app/id6751633484",
+  "play": "https://play.google.com/store/apps/details?id=com.infs.doffishaimobile",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6751633484",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.infs.doffishaimobile",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "พันธุ์ปลา ปลา สัตว์น้ำ AI กรมประมง",
+  "_from": "social"
+ },
+ {
+  "name": "เช็คแล้ง",
+  "owner": "สำนักงานพัฒนาเทคโนโลยีอวกาศและภูมิสารสนเทศ (GISTDA)",
+  "desc": "ติดตามความเสี่ยงภัยแล้งรายแปลงของข้าว ข้าวโพด มันสำปะหลัง และอ้อย",
+  "need": "agri",
+  "ios": "https://apps.apple.com/th/app/id6476916406",
+  "play": "https://play.google.com/store/apps/details?id=com.gistda.cropsdrought2",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6476916406",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.gistda.cropsdrought2",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ภัยแล้ง แล้ง เกษตรกร ข้าว อ้อย มันสำปะหลัง gistda",
+  "_from": "social"
+ },
+ {
+  "name": "BurnCheck",
+  "owner": "สำนักงานพัฒนาเทคโนโลยีอวกาศและภูมิสารสนเทศ (GISTDA)",
+  "desc": "เช็กช่วงเวลาที่เหมาะกับการจัดการเชื้อเพลิงเกษตรเพื่อลดหมอกควันไฟป่า",
+  "need": "env",
+  "ios": "https://apps.apple.com/th/app/id1556975247",
+  "play": "https://play.google.com/store/apps/details?id=com.gistda.burncheck",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1556975247",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.gistda.burncheck",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "เผา ขออนุญาตเผา หมอกควัน ไฟป่า ฝุ่น gistda",
+  "_from": "social"
+ },
+ {
+  "name": "THAI DISASTER ALERT",
+  "owner": "กรมป้องกันและบรรเทาสาธารณภัย",
+  "desc": "รับประกาศแจ้งเตือนสาธารณภัยจากกรมป้องกันและบรรเทาสาธารณภัย",
+  "need": "env",
+  "ios": "https://apps.apple.com/th/app/id1593150344",
+  "play": "https://play.google.com/store/apps/details?id=com.THAIDAlert.DPM",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1593150344",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.THAIDAlert.DPM",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "เตือนภัย ภัยพิบัติ น้ำท่วม พายุ ปภ แจ้งเตือน",
+  "_from": "social"
+ },
+ {
+  "name": "เช็คน้ำ",
+  "owner": "สำนักงานพัฒนาเทคโนโลยีอวกาศและภูมิสารสนเทศ (GISTDA)",
+  "desc": "ติดตามพื้นที่น้ำท่วมและพื้นที่เสี่ยงน้ำท่วมจากข้อมูลดาวเทียมแบบเรียลไทม์",
+  "need": "env",
+  "ios": "https://apps.apple.com/th/app/id6443870348",
+  "play": "https://play.google.com/store/apps/details?id=com.gistda.gflood_warning_beta",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6443870348",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.gistda.gflood_warning_beta",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "น้ำท่วม พื้นที่เสี่ยงน้ำท่วม ดาวเทียม gistda",
+  "_from": "social"
+ },
+ {
+  "name": "เช็คฝุ่น",
+  "owner": "สำนักงานพัฒนาเทคโนโลยีอวกาศและภูมิสารสนเทศ (GISTDA)",
+  "desc": "ดูค่าฝุ่น PM2.5 รายชั่วโมงทั่วประเทศจากดาวเทียมและสถานีตรวจวัด",
+  "need": "env",
+  "ios": "https://apps.apple.com/th/app/id1591356571",
+  "play": "https://play.google.com/store/apps/details?id=com.gistda.pm25check",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1591356571",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.gistda.pm25check",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ฝุ่น PM2.5 คุณภาพอากาศ มลพิษ gistda",
+  "_from": "social"
+ },
+ {
+  "name": "Faipa (ไฟป่า)",
+  "owner": "สำนักงานพัฒนาเทคโนโลยีอวกาศและภูมิสารสนเทศ (GISTDA)",
+  "desc": "ติดตามจุดความร้อนและรับแจ้งเตือนไฟป่าเกือบเรียลไทม์ ค้นได้ตามพื้นที่",
+  "need": "env",
+  "ios": "https://apps.apple.com/th/app/id6462851744",
+  "play": "https://play.google.com/store/apps/details?id=org.gistda.hotspot.mobile",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6462851744",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=org.gistda.hotspot.mobile",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ไฟป่า จุดความร้อน hotspot หมอกควัน gistda",
+  "_from": "social"
+ },
+ {
+  "name": "Badan4Thai",
+  "owner": "กรมทรัพยากรน้ำบาดาล",
+  "desc": "ดูข้อมูลน้ำบาดาลสำหรับประชาชนได้สะดวกทุกที่ทุกเวลา",
+  "need": "env",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=com.dgr.badan4thai",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.dgr.badan4thai",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "น้ำบาดาล บ่อบาดาล เจาะบ่อ กรมทรัพยากรน้ำบาดาล",
+  "_from": "social"
+ },
+ {
+  "name": "SWOC PR",
+  "owner": "กรมชลประทาน",
+  "desc": "ถ่ายภาพเสาวัดระดับน้ำของกรมชลประทานเพื่อรู้ระดับน้ำ และดูรายงานสถานการณ์น้ำ",
+  "need": "env",
+  "ios": "https://apps.apple.com/th/app/id1546752648",
+  "play": "https://play.google.com/store/apps/details?id=com.swoc.pr2025",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1546752648",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.swoc.pr2025",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ระดับน้ำ ชลประทาน สถานการณ์น้ำ น้ำท่วม",
+  "_from": "social"
+ },
+ {
+  "name": "ศูนย์เฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา",
+  "owner": "กรมอุตุนิยมวิทยา",
+  "desc": "ดูข้อมูลแผ่นดินไหวล่าสุดในไทยและประเทศใกล้เคียง ทั้งขนาด ตำแหน่ง และความลึก",
+  "need": "env",
+  "ios": "",
+  "play": "",
+  "web": "https://earthquake.tmd.go.th/",
+  "evidence": [
+   {
+    "url": "https://earthquake.tmd.go.th/",
+    "label": "กรมอุตุนิยมวิทยา"
+   }
+  ],
+  "status": "A",
+  "syn": "แผ่นดินไหว สึนามิ กรมอุตุ 1182",
+  "_from": "social"
+ },
+ {
+  "name": "NBT PLUS",
+  "owner": "กรมประชาสัมพันธ์",
+  "desc": "ดูสด NBT 2HD รายการย้อนหลัง และฟังวิทยุของกรมประชาสัมพันธ์ทั่วประเทศ",
+  "need": "culture",
+  "ios": "https://apps.apple.com/th/app/id6752113376",
+  "play": "https://play.google.com/store/apps/details?id=com.NBTPlus",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6752113376",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.NBTPlus",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "NBT ทีวี วิทยุ กรมประชาสัมพันธ์ สวท ข่าว",
+  "_from": "social"
+ },
+ {
+  "name": "T Sports 7",
+  "owner": "การกีฬาแห่งประเทศไทย",
+  "desc": "ดูถ่ายทอดสดกีฬา ไฮไลต์ย้อนหลัง และข่าวสารวงการกีฬาไทย",
+  "need": "culture",
+  "ios": "https://apps.apple.com/th/app/id1671321838",
+  "play": "https://play.google.com/store/apps/details?id=com.tsports7.app",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1671321838",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.tsports7.app",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "กีฬา ถ่ายทอดสด ฟุตบอล ทีสปอร์ต กกท",
+  "_from": "social"
+ },
+ {
+  "name": "MCOT Connect",
+  "owner": "บริษัท อสมท จำกัด (มหาชน)",
+  "desc": "ดูทีวี ฟังวิทยุ และติดตามข่าวจากทุกสื่อของ อสมท ทั้งสดและย้อนหลัง",
+  "need": "culture",
+  "ios": "https://apps.apple.com/th/app/id548994920",
+  "play": "https://play.google.com/store/apps/details?id=us.citec.project.mcot.activity",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id548994920",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=us.citec.project.mcot.activity",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "อสมท ช่อง 30 วิทยุ ข่าว mcot",
+  "_from": "social"
+ },
+ {
+  "name": "Museum Thailand",
+  "owner": "สถาบันพิพิธภัณฑ์การเรียนรู้แห่งชาติ (มิวเซียมสยาม)",
+  "desc": "ค้นหาข้อมูลพิพิธภัณฑ์ทั่วไทยทุกภาคเพื่อเตรียมตัวก่อนไปเที่ยวชม",
+  "need": "culture",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=org.museumsiam.museumthailand",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=org.museumsiam.museumthailand",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "พิพิธภัณฑ์ มิวเซียม ที่เที่ยว เรียนรู้",
+  "_from": "social"
+ },
+ {
+  "name": "Museum Siam Knowledge Center",
+  "owner": "สถาบันพิพิธภัณฑ์การเรียนรู้แห่งชาติ (มิวเซียมสยาม)",
+  "desc": "ค้นและเข้าถึงสื่อความรู้ด้านประวัติศาสตร์ โบราณคดี และพิพิธภัณฑ์ของมิวเซียมสยาม",
+  "need": "edu",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=com.elibrary.museum",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.elibrary.museum",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ห้องสมุด e-library ประวัติศาสตร์ มิวเซียมสยาม",
+  "_from": "social"
+ },
+ {
+  "name": "AR สสวท. วิทย์ประถม",
+  "owner": "สถาบันส่งเสริมการสอนวิทยาศาสตร์และเทคโนโลยี (สสวท.)",
+  "desc": "ส่องหนังสือเรียนวิทยาศาสตร์ประถมให้เห็นภาพ 3 มิติแบบ AR ช่วยให้เข้าใจง่ายขึ้น",
+  "need": "edu",
+  "ios": "https://apps.apple.com/th/app/id1503650912",
+  "play": "https://play.google.com/store/apps/details?id=com.illusion.ipstp1p6",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1503650912",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.illusion.ipstp1p6",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สสวท AR วิทยาศาสตร์ ประถม หนังสือเรียน",
+  "_from": "social"
+ },
+ {
+  "name": "AR สสวท. วิทย์มัธยมต้น",
+  "owner": "สถาบันส่งเสริมการสอนวิทยาศาสตร์และเทคโนโลยี (สสวท.)",
+  "desc": "ใช้สื่อ AR 3 มิติประกอบหนังสือเรียนวิทยาศาสตร์ระดับมัธยมต้นของ สสวท.",
+  "need": "edu",
+  "ios": "https://apps.apple.com/th/app/id1468234028",
+  "play": "https://play.google.com/store/apps/details?id=th.co.clicknext.IPST",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id1468234028",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.co.clicknext.IPST",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สสวท AR วิทยาศาสตร์ มัธยม หนังสือเรียน",
+  "_from": "social"
+ },
+ {
+  "name": "Edu Pass",
+  "owner": "สำนักงานปลัดกระทรวงศึกษาธิการ (ศูนย์เทคโนโลยีสารสนเทศและการสื่อสาร)",
+  "desc": "ครูและบุคลากรการศึกษายืนยันตัวตนและเข้าระบบต่างๆ ของ ศธ. ด้วยบัญชีเดียว",
+  "need": "edu",
+  "ios": "",
+  "play": "https://play.google.com/store/apps/details?id=th.go.sueksa.eduid",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.sueksa.eduid",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ครู ศธ ยืนยันตัวตน เข้าระบบ กระทรวงศึกษาธิการ",
+  "_from": "social"
+ },
+ {
+  "name": "GHB ALL GEN",
+  "owner": "ธนาคารอาคารสงเคราะห์",
+  "desc": "ขอสินเชื่อบ้าน จ่ายค่างวด เปิดบัญชีเงินฝาก และซื้อสลากออมทรัพย์ ธอส. ผ่านมือถือ",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/ghb-all-gen/id6443715847",
+  "play": "https://play.google.com/store/apps/details?id=th.co.ghbank.allgen",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/ghb-all-gen/id6443715847",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.co.ghbank.allgen",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ธอส ธนาคารอาคารสงเคราะห์ กู้บ้าน สินเชื่อบ้าน ผ่อนบ้าน ค่างวด สลากออมทรัพย์ เงินฝาก",
+  "_from": "economy"
+ },
+ {
+  "name": "GHB ALL HOME",
+  "owner": "ธนาคารอาคารสงเคราะห์",
+  "desc": "ค้นหาบ้านมือสองและทรัพย์ NPA ของ ธอส. บนแผนที่ จองเข้าชม และร่วมประมูลออนไลน์",
+  "need": "home",
+  "ios": "https://apps.apple.com/th/app/ghb-all-home/id1464848274",
+  "play": "https://play.google.com/store/apps/details?id=com.ghbhomecenter.smartnpa",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/ghb-all-home/id1464848274",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.ghbhomecenter.smartnpa",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ธอส บ้านมือสอง ทรัพย์ NPA บ้านหลุดจำนอง คอนโดมือสอง ประมูลบ้าน ซื้อบ้าน",
+  "_from": "economy"
+ },
+ {
+  "name": "GHB ALL BFRIEND",
+  "owner": "ธนาคารอาคารสงเคราะห์",
+  "desc": "ลูกหนี้ ธอส. ยื่นขอประนอมหนี้ ฝากขายทรัพย์ และเช็กสถานะบัญชีเงินกู้ได้เอง",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/ghb-all-bfriend/id1607939983",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/ghb-all-bfriend/id1607939983",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "ธอส ประนอมหนี้ ปรับโครงสร้างหนี้ ผ่อนบ้านไม่ไหว ฝากขายบ้าน หนี้บ้าน",
+  "_from": "economy"
+ },
+ {
+  "name": "SME D Bank",
+  "owner": "ธนาคารพัฒนาวิสาหกิจขนาดกลางและขนาดย่อมแห่งประเทศไทย",
+  "desc": "แอปธนาคารของ ธพว. ให้ผู้ประกอบการ SME โอนเงิน จ่ายบิล และดูรายการบัญชีเงินฝาก",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/sme-d-bank/id6475951585",
+  "play": "https://play.google.com/store/apps/details?id=com.smebank.smedbank",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/sme-d-bank/id6475951585",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.smebank.smedbank",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ธพว เอสเอ็มอีแบงก์ SME ธนาคาร โอนเงิน สินเชื่อ SME ผู้ประกอบการ",
+  "_from": "economy"
+ },
+ {
+  "name": "แบงก์ชาติ",
+  "owner": "ธนาคารแห่งประเทศไทย",
+  "desc": "ดูมาตรการช่วยเหลือของ ธปท. สมัครร่วมโครงการ และเช็กอัตราแลกเปลี่ยนกับดอกเบี้ย",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/%E0%B9%81%E0%B8%9A%E0%B8%87%E0%B8%81-%E0%B8%8A%E0%B8%B2%E0%B8%95/id6766805490",
+  "play": "https://play.google.com/store/apps/details?id=th.or.bot.botmobileapp",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/%E0%B9%81%E0%B8%9A%E0%B8%87%E0%B8%81-%E0%B8%8A%E0%B8%B2%E0%B8%95/id6766805490",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.or.bot.botmobileapp",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ธปท แบงก์ชาติ มาตรการช่วยเหลือ แก้หนี้ อัตราแลกเปลี่ยน ดอกเบี้ย ความรู้การเงิน",
+  "_from": "economy"
+ },
+ {
+  "name": "Thai Banknotes",
+  "owner": "ธนาคารแห่งประเทศไทย",
+  "desc": "เรียนวิธีดูธนบัตรไทยของจริงด้วยการสัมผัส ยกส่อง และพลิกเอียง ป้องกันแบงก์ปลอม",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/thai-banknotes/id1413107237",
+  "play": "https://play.google.com/store/apps/details?id=th.or.bot.thaibanknote",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/thai-banknotes/id1413107237",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.or.bot.thaibanknote",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ธนบัตร แบงก์ปลอม ตรวจธนบัตร ธนบัตรชำรุด แบงก์ชาติ ธปท",
+  "_from": "economy"
+ },
+ {
+  "name": "SEC Check First",
+  "owner": "สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.)",
+  "desc": "เช็กว่าผู้ชักชวนลงทุนหรือผลิตภัณฑ์ได้รับอนุญาตจาก ก.ล.ต. หรือไม่ ก่อนตัดสินใจลงทุน",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/sec-check-first/id1468871839",
+  "play": "https://play.google.com/store/apps/details?id=com.sec.checkfirst",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/sec-check-first/id1468871839",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.sec.checkfirst",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ก.ล.ต. กลต แชร์ลูกโซ่ หลอกลงทุน ตรวจสอบโบรกเกอร์ กองทุน ใบอนุญาต ลงทุน",
+  "_from": "economy"
+ },
+ {
+  "name": "GLO Lottery Official",
+  "owner": "สำนักงานสลากกินแบ่งรัฐบาล",
+  "desc": "ตรวจผลสลากกินแบ่งรัฐบาลด้วยการสแกนบาร์โค้ดหรือกรอกเลข ย้อนหลังได้ 2 ปี",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/glo-lottery-official/id1468862244",
+  "play": "https://play.google.com/store/apps/details?id=th.or.glo.glolotteryapp",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/glo-lottery-official/id1468862244",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.or.glo.glolotteryapp",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ตรวจหวย สลากกินแบ่งรัฐบาล ลอตเตอรี่ ผลสลาก กองสลาก หวย",
+  "_from": "economy"
+ },
+ {
+  "name": "รัฐจ่าย",
+  "owner": "กรมบัญชีกลาง",
+  "desc": "เช็กว่าได้รับเงินสวัสดิการหรือเงินจากโครงการรัฐแล้วหรือยัง ตามสิทธิของตัวเอง",
+  "need": "welfare",
+  "ios": "https://apps.apple.com/th/app/%E0%B8%A3-%E0%B8%90%E0%B8%88-%E0%B8%B2%E0%B8%A2/id1645526495",
+  "play": "https://play.google.com/store/apps/details?id=th.go.cgd.welfareapp",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/%E0%B8%A3-%E0%B8%90%E0%B8%88-%E0%B8%B2%E0%B8%A2/id1645526495",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.cgd.welfareapp",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "เช็กเงินเข้า เงินสวัสดิการ เบี้ยยังชีพ เงินกระตุ้นเศรษฐกิจ กรมบัญชีกลาง รัฐโอนเงิน",
+  "_from": "economy"
+ },
+ {
+  "name": "CGD iHealthCare",
+  "owner": "กรมบัญชีกลาง",
+  "desc": "ข้าราชการเช็กสิทธิรักษาพยาบาลของตนเองและครอบครัว และค้นหาโรงพยาบาลเบิกจ่ายตรง",
+  "need": "health",
+  "ios": "https://apps.apple.com/th/app/cgd-ihealthcare/id1378081960",
+  "play": "https://play.google.com/store/apps/details?id=th.go.cgd.iHealthCare",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/cgd-ihealthcare/id1378081960",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.cgd.iHealthCare",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สิทธิข้าราชการ เบิกจ่ายตรง สวัสดิการรักษาพยาบาล กรมบัญชีกลาง ข้าราชการบำนาญ",
+  "_from": "economy"
+ },
+ {
+  "name": "A Insure",
+  "owner": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร",
+  "desc": "เกษตรกรเช็กสิทธิและซื้อประกันภัยพืชผล พร้อมดูแปลงข้าวหรือข้าวโพดที่ขึ้นทะเบียนไว้",
+  "need": "agri",
+  "ios": "https://apps.apple.com/th/app/a-insure/id1554415362",
+  "play": "https://play.google.com/store/apps/details?id=th.or.baac.baacinsure",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/a-insure/id1554415362",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.or.baac.baacinsure",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ธกส ประกันภัยพืชผล ประกันข้าว ประกันนาข้าว ข้าวโพด เกษตรกร กรมธรรม์",
+  "_from": "economy"
+ },
+ {
+  "name": "OOmTanG ออมตังค์",
+  "owner": "ธนาคารออมสิน",
+  "desc": "เรียนความรู้การเงินฟรี ทำแบบทดสอบ และใช้เครื่องมือตรวจสุขภาพการเงินหรือจดรายรับรายจ่าย",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/oomtang/id1545326217",
+  "play": "https://play.google.com/store/apps/details?id=th.co.arip.ofl",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/oomtang/id1545326217",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.co.arip.ofl",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ออมสิน ออมตังค์ ความรู้การเงิน วางแผนการเงิน รายรับรายจ่าย ออมเงิน",
+  "_from": "economy"
+ },
+ {
+  "name": "TRD Property Valuation",
+  "owner": "กรมธนารักษ์",
+  "desc": "ค้นหาราคาประเมินที่ดิน ห้องชุด และสิ่งปลูกสร้างที่ใช้คิดภาษีและค่าธรรมเนียมโอน",
+  "need": "home",
+  "ios": "https://apps.apple.com/th/app/trd-property-valuation/id1488063387",
+  "play": "https://play.google.com/store/apps/details?id=th.go.treasury.realestateassess",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/trd-property-valuation/id1488063387",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.treasury.realestateassess",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ราคาประเมินที่ดิน ราคาประเมินคอนโด กรมธนารักษ์ ราคาที่ดิน ภาษีที่ดิน ค่าโอน",
+  "_from": "economy"
+ },
+ {
+  "name": "TRD Smart Pay",
+  "owner": "กรมธนารักษ์",
+  "desc": "ผู้เช่าที่ราชพัสดุจ่ายค่าเช่าออนไลน์ และดูข้อมูลสัญญากับทรัพย์สินที่เช่าไว้",
+  "need": "home",
+  "ios": "https://apps.apple.com/th/app/trd-smart-pay/id1551793197",
+  "play": "https://play.google.com/store/apps/details?id=th.go.treasury.trdsmartpays",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/trd-smart-pay/id1551793197",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.treasury.trdsmartpays",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ที่ราชพัสดุ ค่าเช่าที่ราชพัสดุ กรมธนารักษ์ เช่าที่ดินรัฐ จ่ายค่าเช่า",
+  "_from": "economy"
+ },
+ {
+  "name": "TRD e-Commerce",
+  "owner": "กรมธนารักษ์",
+  "desc": "สั่งซื้อเหรียญที่ระลึกและผลิตภัณฑ์เหรียญจากร้านค้าของกรมธนารักษ์ทางออนไลน์",
+  "need": "culture",
+  "ios": "https://apps.apple.com/th/app/trd-e-commerce/id6499300418",
+  "play": "https://play.google.com/store/apps/details?id=th.go.treasury.ecommerce",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/trd-e-commerce/id6499300418",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.treasury.ecommerce",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "เหรียญที่ระลึก กรมธนารักษ์ กองกษาปณ์ สะสมเหรียญ ซื้อเหรียญ",
+  "_from": "economy"
+ },
+ {
+  "name": "ลงทะเบียนเพื่อสวัสดิการแห่งรัฐ",
+  "owner": "กระทรวงการคลัง",
+  "desc": "ลงทะเบียนและเช็กสถานะบัตรสวัสดิการแห่งรัฐ ตามรอบที่กระทรวงการคลังเปิดรับ",
+  "need": "welfare",
+  "ios": "",
+  "play": "",
+  "web": "https://welfare.mof.go.th/",
+  "evidence": [
+   {
+    "url": "https://welfare.mof.go.th/",
+    "label": "welfare.mof.go.th"
+   },
+   {
+    "url": "https://register-welfare.mof.go.th/welfare-customer-web/check-status",
+    "label": "ตรวจสอบสถานะ"
+   }
+  ],
+  "status": "A",
+  "syn": "บัตรสวัสดิการแห่งรัฐ บัตรคนจน ลงทะเบียนคนจน ตรวจสอบสิทธิ สวัสดิการ",
+  "_from": "economy"
+ },
+ {
+  "name": "ศคง. 1213",
+  "owner": "ธนาคารแห่งประเทศไทย",
+  "desc": "ร้องเรียนปัญหาบริการธนาคาร และเปรียบเทียบค่าธรรมเนียมหรือสินเชื่อของแต่ละสถาบันการเงิน",
+  "need": "report",
+  "ios": "",
+  "play": "",
+  "web": "https://www.1213.or.th/",
+  "evidence": [
+   {
+    "url": "https://www.1213.or.th/th/Pages/default.aspx",
+    "label": "1213.or.th"
+   },
+   {
+    "url": "https://app.bot.or.th/1213/MCPD/FeeApp",
+    "label": "เปรียบเทียบค่าธรรมเนียม"
+   }
+  ],
+  "status": "A",
+  "syn": "1213 ร้องเรียนธนาคาร ศูนย์คุ้มครองผู้ใช้บริการทางการเงิน ค่าธรรมเนียม เปรียบเทียบสินเชื่อ ธปท",
+  "_from": "economy"
+ },
+ {
+  "name": "e-GP ระบบจัดซื้อจัดจ้างภาครัฐ",
+  "owner": "กรมบัญชีกลาง",
+  "desc": "ค้นหาประกาศจัดซื้อจัดจ้าง ราคากลาง และผลผู้ชนะการเสนอราคาของหน่วยงานรัฐ",
+  "need": "biz",
+  "ios": "",
+  "play": "",
+  "web": "https://www.gprocurement.go.th/",
+  "evidence": [
+   {
+    "url": "https://www.gprocurement.go.th/",
+    "label": "gprocurement.go.th"
+   },
+   {
+    "url": "https://process3.gprocurement.go.th/EGPWeb/jsp/index_new.jsp",
+    "label": "ระบบ e-GP"
+   }
+  ],
+  "status": "A",
+  "syn": "จัดซื้อจัดจ้าง ประมูลงานรัฐ e-bidding TOR ราคากลาง ผู้ค้ากับรัฐ",
+  "_from": "economy"
+ },
+ {
+  "name": "Thailand Post",
+  "owner": "ไปรษณีย์ไทย",
+  "desc": "ติดตามพัสดุ คำนวณค่าส่ง ออกแบบฉลากชื่อร้าน และจ่ายภาษีนำเข้าได้ในแอปเดียว",
+  "need": "biz",
+  "ios": "https://apps.apple.com/th/app/thailand-post/id6754161167",
+  "play": "https://play.google.com/store/apps/details?id=th.co.thailandpost.superapp",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/thailand-post/id6754161167",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.co.thailandpost.superapp",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ไปรษณีย์ไทย เช็คพัสดุ ค่าส่ง EMS ภาษีนำเข้า ส่งของ พิมพ์ฉลาก",
+  "_from": "economy"
+ },
+ {
+  "name": "Prompt Post",
+  "owner": "ไปรษณีย์ไทย",
+  "desc": "ตู้ไปรษณีย์ดิจิทัลไว้รับส่งและเก็บจดหมายราชการ บิล ใบเสร็จ พร้อมติดตามพัสดุอัตโนมัติ",
+  "need": "gov",
+  "ios": "https://apps.apple.com/th/app/prompt-post-by-thp/id6443534436",
+  "play": "https://play.google.com/store/apps/details?id=th.co.thailandpost.tdh.promptpost",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/prompt-post-by-thp/id6443534436",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.co.thailandpost.tdh.promptpost",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ไปรษณีย์ดิจิทัล จดหมายราชการ เอกสารอิเล็กทรอนิกส์ ตู้ไปรษณีย์ ไปรษณีย์ไทย",
+  "_from": "economy"
+ },
+ {
+  "name": "D/ID",
+  "owner": "ไปรษณีย์ไทย",
+  "desc": "สร้างรหัสที่อยู่ดิจิทัลไว้ใช้แทนชื่อ ที่อยู่ และเบอร์โทร เวลาส่งหรือรับพัสดุ",
+  "need": "biz",
+  "ios": "https://apps.apple.com/th/app/d-id/id6499127134",
+  "play": "https://play.google.com/store/apps/details?id=com.thailandpost.did",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/d-id/id6499127134",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.thailandpost.did",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ที่อยู่ดิจิทัล รหัสที่อยู่ DID ไปรษณีย์ไทย ส่งพัสดุ",
+  "_from": "economy"
+ },
+ {
+  "name": "Wallet@POST",
+  "owner": "ไปรษณีย์ไทย",
+  "desc": "กระเป๋าเงินอิเล็กทรอนิกส์ของไปรษณีย์ไทย ใช้จ่ายออนไลน์และถอนเงินสดที่ไปรษณีย์ได้",
+  "need": "money",
+  "ios": "https://apps.apple.com/th/app/wallet-post/id1353672238",
+  "play": "https://play.google.com/store/apps/details?id=com.ccpp.ThaiPost",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/wallet-post/id1353672238",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.ccpp.ThaiPost",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "วอลเล็ท ไปรษณีย์ไทย อีวอลเล็ท ถอนเงิน ธนาณัติ",
+  "_from": "economy"
+ },
+ {
+  "name": "MRTA Connect",
+  "owner": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+  "desc": "ดูเส้นทาง ค่าโดยสาร บัตรโดยสาร และสถานที่ใกล้สถานีรถไฟฟ้าในความดูแลของ รฟม.",
+  "need": "travel",
+  "ios": "https://apps.apple.com/th/app/mrta-connect/id1496902027",
+  "play": "https://play.google.com/store/apps/details?id=com.mrta.mrta",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/mrta-connect/id1496902027",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.mrta.mrta",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "รฟม รถไฟฟ้าใต้ดิน MRT สายสีน้ำเงิน สายสีม่วง ค่าโดยสาร สถานี",
+  "_from": "economy"
+ },
+ {
+  "name": "MRTA PARKING",
+  "owner": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+  "desc": "สมัคร ต่ออายุ และจ่ายค่าจอดรถรายเดือนที่อาคารจอดรถของ รฟม. พร้อมดูที่ว่าง",
+  "need": "travel",
+  "ios": "https://apps.apple.com/th/app/mrta-parking/id1579312949",
+  "play": "https://play.google.com/store/apps/details?id=com.mrta.mrtaparking",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/mrta-parking/id1579312949",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.mrta.mrtaparking",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ที่จอดรถ รฟม จอดรถรายเดือน จอดแล้วจร park and ride MRT",
+  "_from": "economy"
+ },
+ {
+  "name": "BMTA BUS",
+  "owner": "องค์การขนส่งมวลชนกรุงเทพ",
+  "desc": "ดูตำแหน่งรถเมล์ ขสมก. แบบเรียลไทม์ เวลาถึงป้าย และค้นหาสายรถจากต้นทางถึงปลายทาง",
+  "need": "travel",
+  "ios": "https://apps.apple.com/th/app/id6738836757",
+  "play": "https://play.google.com/store/apps/details?id=co.viabus.bmtamb",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/id6738836757",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=co.viabus.bmtamb",
+    "label": "Google Play"
+   },
+   {
+    "url": "https://thailand.go.th/event-detail/--bmta-bus------",
+    "label": "thailand.go.th"
+   }
+  ],
+  "status": "A",
+  "syn": "รถเมล์ ขสมก ติดตามรถเมล์ รถเมล์มาไหม สายรถเมล์ ป้ายรถเมล์",
+  "_from": "economy"
+ },
+ {
+  "name": "BMTA Application",
+  "owner": "องค์การขนส่งมวลชนกรุงเทพ",
+  "desc": "สแกน QR จ่ายค่ารถเมล์ ขสมก. เติมเงิน และค้นหาสายรถหรือป้ายรถเมล์",
+  "need": "travel",
+  "ios": "https://apps.apple.com/th/app/bmta-application/id6742535169",
+  "play": "https://play.google.com/store/apps/details?id=com.bmtawallet",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/bmta-application/id6742535169",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.bmtawallet",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "รถเมล์ ขสมก จ่ายค่ารถเมล์ QR สแกนจ่าย ค่าโดยสาร",
+  "_from": "economy"
+ },
+ {
+  "name": "EXAT Portal",
+  "owner": "การทางพิเศษแห่งประเทศไทย",
+  "desc": "เช็กยอดและเติมเงิน Easy Pass ดูประวัติผ่านทาง และแจ้งเหตุฉุกเฉินบนทางด่วน",
+  "need": "car",
+  "ios": "https://apps.apple.com/th/app/exat-portal/id1295736283",
+  "play": "https://play.google.com/store/apps/details?id=th.co.exat.android.exatportal",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/exat-portal/id1295736283",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.co.exat.android.exatportal",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "Easy Pass อีซี่พาส ทางด่วน กทพ เติมเงินทางด่วน เช็กยอด Easy Pass",
+  "_from": "economy"
+ },
+ {
+  "name": "SRT Timetable",
+  "owner": "การรถไฟแห่งประเทศไทย",
+  "desc": "เช็กเวลาเดินรถไฟทุกขบวนของ รฟท. พร้อมค่าโดยสารแต่ละชั้นและเส้นทาง",
+  "need": "travel",
+  "ios": "https://apps.apple.com/th/app/srt-timetable-%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B9%80%E0%B8%94-%E0%B8%99%E0%B8%A3%E0%B8%96/id1612757081",
+  "play": "https://play.google.com/store/apps/details?id=marstech.srt.timetablefares.Railway",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/srt-timetable-%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B9%80%E0%B8%94-%E0%B8%99%E0%B8%A3%E0%B8%96/id1612757081",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=marstech.srt.timetablefares.Railway",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ตารางรถไฟ เวลารถไฟ รถไฟไทย รฟท ค่าตั๋วรถไฟ ขบวนรถไฟ",
+  "_from": "economy"
+ },
+ {
+  "name": "DRR ITS ทางหลวงชนบท",
+  "owner": "กรมทางหลวงชนบท",
+  "desc": "ดูปริมาณจราจร จุดเฝ้าระวังน้ำท่วม และค่าฝุ่น PM2.5 บนถนนทางหลวงชนบท",
+  "need": "travel",
+  "ios": "https://apps.apple.com/th/app/drr-its/id6805776385",
+  "play": "https://play.google.com/store/apps/details?id=th.go.drr.its",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/drr-its/id6805776385",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.drr.its",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ทางหลวงชนบท ทช สภาพจราจร น้ำท่วมถนน ถนนชนบท เส้นทาง",
+  "_from": "economy"
+ },
+ {
+  "name": "BKP iService",
+  "owner": "การท่าเรือแห่งประเทศไทย",
+  "desc": "ค้นหาข้อมูลตู้คอนเทนเนอร์ด้วยหมายเลขตู้ และดูตารางเรือของท่าเรือกรุงเทพ",
+  "need": "biz",
+  "ios": "https://apps.apple.com/th/app/bkp-iservice/id1560089400",
+  "play": "https://play.google.com/store/apps/details?id=com.pat.patmobileapp",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/bkp-iservice/id1560089400",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.pat.patmobileapp",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ท่าเรือกรุงเทพ คลองเตย ตู้คอนเทนเนอร์ ตารางเรือ กทท ขนส่งสินค้า",
+  "_from": "economy"
+ },
+ {
+  "name": "NT easy life+",
+  "owner": "บริษัท โทรคมนาคมแห่งชาติ จำกัด (มหาชน)",
+  "desc": "ลูกค้า NT เช็กค่าบริการ จ่ายบิล และสมัครแพ็กเกจใหม่ได้เองตลอด 24 ชั่วโมง",
+  "need": "util",
+  "ios": "https://apps.apple.com/th/app/nt-easy-life/id6677023878",
+  "play": "https://play.google.com/store/apps/details?id=com.ntsuperapp",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/nt-easy-life/id6677023878",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.ntsuperapp",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "NT ทีโอที แคท เน็ตบ้าน จ่ายบิลอินเทอร์เน็ต มือถือ my โทรศัพท์บ้าน",
+  "_from": "economy"
+ },
+ {
+  "name": "โซลาร์ภาคประชาชน",
+  "owner": "การไฟฟ้าส่วนภูมิภาค และการไฟฟ้านครหลวง",
+  "desc": "ลงทะเบียนรับเงินสนับสนุนติดตั้งโซลาร์บนหลังคาบ้าน สูงสุด 50,000 บาทต่อราย",
+  "need": "util",
+  "ios": "",
+  "play": "",
+  "web": "https://peoplesolar.pea.co.th/",
+  "evidence": [
+   {
+    "url": "https://www.pea.co.th/news/corporate-news/2618",
+    "label": "กฟภ."
+   },
+   {
+    "url": "https://www.mea.or.th/electricity/about-solar-cell/meapeoplesolar27102026",
+    "label": "กฟน."
+   }
+  ],
+  "status": "A",
+  "syn": "โซลาร์เซลล์ โซลาร์รูฟท็อป ติดโซลาร์ เงินอุดหนุน ลดค่าไฟ กฟภ กฟน",
+  "_from": "economy"
+ },
+ {
+  "name": "MEA MyEnergy",
+  "owner": "การไฟฟ้านครหลวง",
+  "desc": "ยื่นคำขอขายไฟส่วนเกินจากโซลาร์รูฟท็อปที่บ้านให้ กฟน. และติดตามสถานะคำขอ",
+  "need": "util",
+  "ios": "",
+  "play": "",
+  "web": "https://myenergy.mea.or.th/",
+  "evidence": [
+   {
+    "url": "https://myenergy.mea.or.th/",
+    "label": "myenergy.mea.or.th"
+   },
+   {
+    "url": "https://www.mea.or.th/public-relations/corporate-news-activities/announcement/mea-solar-myenergy-guide-2026",
+    "label": "กฟน."
+   }
+  ],
+  "status": "A",
+  "syn": "ขายไฟ โซลาร์รูฟท็อป กฟน การไฟฟ้านครหลวง ขายไฟคืน",
+  "_from": "economy"
+ },
+ {
+  "name": "3 ชั้น",
+  "owner": "สำนักงาน กสทช.",
+  "desc": "เช็กว่ามีเบอร์มือถือกี่เบอร์ผูกกับบัตรประชาชน แจ้งเบอร์แปลกปลอม และล็อกการเปิดซิมใหม่",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/3-%E0%B8%8A-%E0%B8%99/id1295531411",
+  "play": "https://play.google.com/store/apps/details?id=com.nbtc.threesteps",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/3-%E0%B8%8A-%E0%B8%99/id1295531411",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.nbtc.threesteps",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "กสทช เช็คเบอร์ ซิมผี เบอร์ที่ลงทะเบียน ล็อกซิม บัตรประชาชน มิจฉาชีพ",
+  "_from": "economy"
+ },
+ {
+  "name": "DTT Service Area",
+  "owner": "สำนักงาน กสทช.",
+  "desc": "หาทิศทางรับสัญญาณทีวีดิจิทัล และเช็กว่าบ้านอยู่ในพื้นที่ครอบคลุมสัญญาณหรือไม่",
+  "need": "util",
+  "ios": "https://apps.apple.com/th/app/dtt-service-area/id906264193",
+  "play": "https://play.google.com/store/apps/details?id=esrith.nbtc.dtv",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/dtt-service-area/id906264193",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=esrith.nbtc.dtv",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ทีวีดิจิทัล สัญญาณทีวี เสาอากาศ กสทช ทีวีไม่มีสัญญาณ",
+  "_from": "economy"
+ },
+ {
+  "name": "NBTC Service Portal",
+  "owner": "สำนักงาน กสทช.",
+  "desc": "ขอข้อมูล ยื่นขอใบอนุญาต และร้องเรียนปัญหาโทรคมนาคมหรือวิทยุโทรทัศน์กับ กสทช.",
+  "need": "report",
+  "ios": "https://apps.apple.com/th/app/nbtc-service-portal/id6444025993",
+  "play": "https://play.google.com/store/apps/details?id=th.go.nbtc.oss",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/nbtc-service-portal/id6444025993",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.nbtc.oss",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "กสทช ร้องเรียนค่ายมือถือ ใบอนุญาตวิทยุ 1200 โทรคมนาคม",
+  "_from": "economy"
+ },
+ {
+  "name": "ศูนย์ 1212 ETDA",
+  "owner": "สำนักงานพัฒนาธุรกรรมทางอิเล็กทรอนิกส์ (สพธอ.)",
+  "desc": "แจ้งปัญหาซื้อขายออนไลน์ โดนโกง หรือภัยไซเบอร์ และติดตามเรื่องด้วยรหัสร้องเรียน",
+  "need": "report",
+  "ios": "",
+  "play": "",
+  "web": "https://1212.etda.or.th/",
+  "evidence": [
+   {
+    "url": "https://1212.etda.or.th/Home/Index",
+    "label": "1212.etda.or.th"
+   },
+   {
+    "url": "https://www.etda.or.th/th/pr-news/Proactive-1212-OCC.aspx",
+    "label": "สพธอ."
+   }
+  ],
+  "status": "A",
+  "syn": "1212 ร้องเรียนออนไลน์ ซื้อของออนไลน์โดนโกง สินค้าไม่ตรงปก เว็บผิดกฎหมาย ETDA",
+  "_from": "economy"
+ },
+ {
+  "name": "SME CONNEXT",
+  "owner": "สำนักงานส่งเสริมวิสาหกิจขนาดกลางและขนาดย่อม (สสว.)",
+  "desc": "รับข่าวสาร ความรู้ และจับคู่ธุรกิจกับผู้ประกอบการรายอื่นสำหรับ SME จาก สสว.",
+  "need": "biz",
+  "ios": "https://apps.apple.com/th/app/sme-connext/id1433275306",
+  "play": "https://play.google.com/store/apps/details?id=co.th.avalue.sme_connext",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/sme-connext/id1433275306",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=co.th.avalue.sme_connext",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "สสว SME เอสเอ็มอี จับคู่ธุรกิจ ผู้ประกอบการ อบรม",
+  "_from": "economy"
+ },
+ {
+  "name": "DITP ONE",
+  "owner": "กรมส่งเสริมการค้าระหว่างประเทศ",
+  "desc": "รวมข้อมูลการค้าต่างประเทศ ขอคำปรึกษา และสมัครร่วมกิจกรรมส่งเสริมการส่งออก",
+  "need": "biz",
+  "ios": "https://apps.apple.com/th/app/ditp-one/id1533061346",
+  "play": "https://play.google.com/store/apps/details?id=com.ditp.ditpone",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/ditp-one/id1533061346",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.ditp.ditpone",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ส่งออก DITP กรมส่งเสริมการค้าระหว่างประเทศ งานแสดงสินค้า การค้าต่างประเทศ",
+  "_from": "economy"
+ },
+ {
+  "name": "FTA Choice",
+  "owner": "กรมเจรจาการค้าระหว่างประเทศ",
+  "desc": "ค้นหาอัตราภาษีนำเข้า-ส่งออก และสิทธิประโยชน์จากความตกลงการค้าเสรีของแต่ละสินค้า",
+  "need": "biz",
+  "ios": "https://apps.apple.com/th/app/fta-choice/id6474173602",
+  "play": "https://play.google.com/store/apps/details?id=th.go.dtn.ftachoicebydtn",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/fta-choice/id6474173602",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.dtn.ftachoicebydtn",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "FTA เขตการค้าเสรี ภาษีนำเข้า ส่งออก สิทธิประโยชน์ทางภาษี",
+  "_from": "economy"
+ },
+ {
+  "name": "HS Check",
+  "owner": "กรมศุลกากร",
+  "desc": "ค้นหาพิกัดอัตราภาษีศุลกากรสำหรับสินค้าที่จะนำเข้ามาในประเทศไทย",
+  "need": "biz",
+  "ios": "https://apps.apple.com/th/app/hs-check/id1190764347",
+  "play": "",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/hs-check/id1190764347",
+    "label": "App Store"
+   }
+  ],
+  "status": "A",
+  "syn": "พิกัดศุลกากร HS code ภาษีนำเข้า ศุลกากร นำเข้าสินค้า",
+  "_from": "economy"
+ },
+ {
+  "name": "ระบบค้นหาข้อมูลทรัพย์สินทางปัญญา",
+  "owner": "กรมทรัพย์สินทางปัญญา",
+  "desc": "ค้นหาเครื่องหมายการค้า สิทธิบัตร และอนุสิทธิบัตรที่ยื่นจดในไทย ก่อนตั้งชื่อแบรนด์",
+  "need": "biz",
+  "ios": "",
+  "play": "",
+  "web": "https://search.ipthailand.go.th/",
+  "evidence": [
+   {
+    "url": "https://search.ipthailand.go.th/",
+    "label": "search.ipthailand.go.th"
+   },
+   {
+    "url": "https://eservice.ipthailand.go.th/",
+    "label": "DIP e-Service"
+   }
+  ],
+  "status": "A",
+  "syn": "เครื่องหมายการค้า จดทะเบียนการค้า สิทธิบัตร ตรวจค้นแบรนด์ ทรัพย์สินทางปัญญา โลโก้",
+  "_from": "economy"
+ },
+ {
+  "name": "LTR Visa TH",
+  "owner": "สำนักงานคณะกรรมการส่งเสริมการลงทุน (BOI)",
+  "desc": "ติดตามสถานะคำขอวีซ่าผู้พำนักระยะยาว (LTR) และจัดการผู้ติดตามได้ในแอปเดียว",
+  "need": "foreign",
+  "ios": "https://apps.apple.com/th/app/ltr-visa-th/id6757744850",
+  "play": "https://play.google.com/store/apps/details?id=th.go.boi.ltr",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/ltr-visa-th/id6757744850",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=th.go.boi.ltr",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "วีซ่า LTR วีซ่าระยะยาว BOI ต่างชาติ long term resident",
+  "_from": "economy"
+ },
+ {
+  "name": "DPT Landuse Plan",
+  "owner": "กรมโยธาธิการและผังเมือง",
+  "desc": "เช็กผังเมืองและข้อกำหนดการใช้ประโยชน์ที่ดินในแต่ละพื้นที่ทั่วประเทศ",
+  "need": "home",
+  "ios": "https://apps.apple.com/th/app/dpt-landuse-plan/id1573524031",
+  "play": "https://play.google.com/store/apps/details?id=com.dptdds.citymap.site",
+  "web": "",
+  "evidence": [
+   {
+    "url": "https://apps.apple.com/th/app/dpt-landuse-plan/id1573524031",
+    "label": "App Store"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.dptdds.citymap.site",
+    "label": "Google Play"
+   }
+  ],
+  "status": "A",
+  "syn": "ผังเมือง สีผังเมือง การใช้ที่ดิน โยธาธิการ สร้างบ้าน ซื้อที่ดิน",
+  "_from": "economy"
+ }
+]
